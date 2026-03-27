@@ -1,0 +1,20 @@
+[
+  {
+    "sector": "電気機器",
+    "count": 4,
+    "avgFcfYield": 6.9,
+    "avgRoic": 11.0
+  },
+  {
+    "sector": "機械",
+    "count": 3,
+    "avgFcfYield": 8.7,
+    "avgRoic": 15.0
+  },
+  {
+    "sector": "化学",
+    "count": 3,
+    "avgFcfYield": 8.5,
+    "avgRoic": 11.6
+  }
+]

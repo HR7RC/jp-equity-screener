@@ -1,0 +1,12 @@
+{
+  "lastUpdated": "2026-03-20",
+  "totalUniverse": 3800,
+  "passedCount": 10,
+  "criteria": {
+    "fcfYieldMin": 5.0,
+    "roicMin": 7.0,
+    "qualityScoreMin": 60,
+    "technicalFilter": "50MA以下 or 200MA近辺"
+  },
+  "methodology": "EDINET有報ベースのFCF利回り・ROIC・成長の質を多因子スクリーニングし、テクニカルフィルターでエントリータイミングを判定。"
+}
