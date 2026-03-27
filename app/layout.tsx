@@ -15,13 +15,30 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_BASE_URL ?? "https://jp-equity-screener.vercel.app"
+  ),
   title: "JP Equity Screener | 多因子スクリーニング・ダッシュボード",
   description:
     "EDINET有報ベースのFCF利回り・ROIC・成長の質を多因子スクリーニング。日本株の割安高品質銘柄をインタラクティブに可視化。",
   openGraph: {
     title: "JP Equity Screener",
-    description: "多因子スクリーニング・ダッシュボード",
+    description:
+      "EDINET有報ベースのFCF利回り・ROIC・成長の質を多因子スクリーニング。日本株の割安高品質銘柄をインタラクティブに可視化。",
     type: "website",
+    siteName: "JP Equity Screener",
+    locale: "ja_JP",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JP Equity Screener | 多因子スクリーニング",
+    description:
+      "FCF利回り×ROIC×成長の質で日本株をスクリーニング。割安高品質銘柄を可視化。",
+    creator: "@HR7_CMA",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
